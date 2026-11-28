@@ -1,0 +1,6 @@
+id,category,V1_score,V1_quality_pct,V1_status,V2_score,V2_quality_pct,V2_status,V3_score,V3_quality_pct,V3_status,V1_to_V2_improvement_pp,V2_to_V3_improvement_pp,V1_to_V3_improvement_pp
+15,Customer Retention,20,80.0,FAIL,21,84.0,PASS,21,84.0,FAIL,4.0,0.0,4.0
+16,Revenue Growth,18,72.0,FAIL,19,76.0,FAIL,21,84.0,FAIL,4.0,8.0,12.0
+17,Customer Reactivation,21,84.0,FAIL,21,84.0,FAIL,21,84.0,FAIL,0.0,0.0,0.0
+18,Marketing Prioritization,15,60.0,FAIL,17,68.0,FAIL,21,84.0,FAIL,8.0,16.0,24.0
+19,Marketing Experimentation,18,72.0,FAIL,18,72.0,FAIL,18,72.0,FAIL,0.0,0.0,0.0

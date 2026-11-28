@@ -1,0 +1,4 @@
+version,total_tests,passed,failed,errors,average_score,average_quality_pct,pass_rate_pct
+V1,5,0,5,0,18.4,73.6,0.0
+V2,5,1,4,0,19.2,76.8,20.0
+V3,5,0,5,0,20.4,81.6,0.0

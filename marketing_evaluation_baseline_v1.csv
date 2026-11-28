@@ -1,0 +1,606 @@
+id,category,question,response,data_grounding,business_relevance,actionability,measurement,analytical_accuracy,total_score,percentage,status
+15,Customer Retention,How can we retain our Delight customers?,"## Key Findings
+
+Your **Delight customers are your most valuable segment** and warrant strategic retention focus:
+
+| Metric | Delight | Business Context |
+|--------|---------|------------------|
+| **Customer Count** | 361 (6.2% of base) | Small but elite segment |
+| **Revenue Contribution** | £8.54M (49.9% of total) | Nearly **half your revenue** from 6% of customers |
+| **Revenue per Customer** | £23,657 | 8x the average business customer |
+| **Purchase Frequency** | 37 orders (historical) | Highly engaged repeat buyers |
+| **Average Order Value** | £638 | Strong transaction size |
+| **Average Recency** | 29 days | Recently active—good retention indicator |
+
+Notably, **all 361 Delight customers are currently classified as ""Active""** (most recent purchase within 32 days), indicating strong ongoing engagement.
+
+---
+
+## Supporting Data
+
+**Customer Status Breakdown (All Segments):**
+- Active: 2,871 customers (49.1%)
+- At Risk: 592 customers (10.1%)
+- Inactive: 2,389 customers (40.8%)
+
+**Delight vs. Other Segments:**
+- Delight customers have the highest purchase frequency (37 orders) and second-highest average order value
+- Only the ""Pamper"" segment has higher order values (£934 vs. £638), but Pamper customers purchase far less frequently (10.5 vs. 37 orders)
+- Delight customers dominate purchases of your top products: 55% penetration on the Regency Cakestand, 53% on the White Hanging Heart T-Light Holder
+
+---
+
+## Business Implications
+
+**Revenue Concentration Risk:**
+Your Delight segment represents extreme concentration—nearly 50% of revenue from just 6% of customers. This creates both opportunity and vulnerability. Losing even a portion of these customers to competitors or inactivity would significantly impact revenue.
+
+**High Engagement Signals:**
+The low average recency (29 days) and high purchase frequency suggest strong product affinity and positive customer experience. These are your most loyal, valuable customers.
+
+**Product Preference Clarity:**
+Delight customers have clear preferences for decorative and home goods products (cakestands, t-light holders, bags, ornaments, bunting), suggesting strong category affinity.
+
+---
+
+## Actionable Recommendations
+
+### 1. **Establish a VIP Loyalty Program**
+
+**Rationale:** Delight customers already demonstrate high value and frequency. A structured VIP program can reinforce their loyalty and increase switching costs.
+
+**Proposed Actions:**
+- Create exclusive perks: early access to new products, exclusive collections, free shipping on orders above a threshold
+- Offer tiered rewards tied to spending (e.g., points per pound spent, redeemable for discounts or exclusive products)
+- Provide personalized service: dedicated customer support or account management
+
+**Business Objective:** Increase customer lifetime value, reduce churn risk, and create emotional connection
+
+**KPIs to Monitor:**
+- Churn rate (customers dropping out of Delight segment)
+- Program enrollment and engagement rates
+- Year-over-year revenue per Delight customer
+- Repeat purchase frequency trends
+
+---
+
+### 2. **Develop Personalized Product Recommendations**
+
+**Rationale:** Delight customers show strong affinity for home décor and seasonal products. Cross-selling new products within their preferred categories can drive incremental basket size.
+
+**Proposed Actions:**
+- Recommend complementary products based on purchase history (e.g., if a customer purchased cakestands and t-light holders, recommend matching tableware)
+- Use purchase recency to trigger seasonal or themed collections aligned with their preferences
+- Create ""New Arrivals"" notifications for product categories they historically purchase from
+
+**Business Objective:** Increase average order value and purchase frequency
+
+**KPIs to Monitor:**
+- Average order value trend (Delight segment)
+- Cross-category purchase rate
+- Click-through and conversion rates on personalized recommendations
+
+---
+
+### 3. **Implement Proactive Re-engagement Triggers**
+
+**Rationale:** While Delight customers are currently active, maintaining regular engagement prevents them from drifting into the ""At Risk"" or ""Inactive"" categories.
+
+**Proposed Actions:**
+- Set engagement thresholds: if a Delight customer hasn't purchased in 60+ days (vs. historical 29-day average), trigger a personalized outreach campaign
+- Offer win-back incentives for extended inactivity (e.g., limited-time discount on a product they frequently purchase)
+- Create compelling email campaigns highlighting new products in their preferred categories before they fall into inactivity
+
+**Business Objective:** Prevent customer migration to lower-value segments; maintain engagement momentum
+
+**KPIs to Monitor:**
+- Percentage of Delight customers remaining active month-over-month
+- Time-to-purchase after re-engagement campaigns
+- Campaign response rates and conversion
+
+---
+
+### 4. **Build Community and Brand Advocacy**
+
+**Rationale:** Delight customers are your most engaged and highest-value group. They're ideal advocates for brand amplification.
+
+**Proposed Actions:**
+- Invite Delight customers to exclusive virtual or in-person events (product previews, design workshops)
+- Create a customer referral program with meaningful incentives for successful referrals (e.g., exclusive discounts or free items)
+- Encourage user-generated content (reviews, photos, testimonials) with rewards or recognition
+
+**Business Objective:** Reduce acquisition costs for high-value customers through word-of-mouth; deepen emotional brand connection
+
+**KPIs to Monitor:**
+- Referral conversion rate and customer acquisition cost of referred customers
+- User-generated content volume and engagement
+- Net Promoter Score (NPS) for Delight segment
+
+---
+
+### 5. **Monitor and Optimize Product Availability**
+
+**Rationale:** Top products show high penetration in the Delight segment. Stockouts or discontinuation of these items could disrupt purchasing patterns.
+
+**Proposed Actions:**
+- Prioritize inventory management for top 5 Delight products (Regency Cakestand, White Hanging Heart T-Light, Red Retrospot Bag, Bird Ornaments, Party Bunting)
+- Plan product refreshes or new variants of these bestsellers to sustain interest
+- Create waiting lists or pre-order options if stock is limited
+
+**Business Objective:** Prevent purchase abandonment; sustain repeat purchase momentum
+
+**KPIs to Monitor:**
+- Out-of-stock frequency for top products
+- Purchase rate for new product variants or refreshes
+- Customer satisfaction scores for product availability
+
+---
+
+## KPIs to Monitor
+
+| KPI | Purpose |
+|-----|---------|
+| **Delight Segment Churn Rate** | Track migration to lower-value segments |
+| **Average Revenue per Delight Customer** | Measure growth or decline in customer value |
+| **Purchase Frequency (Delight)** | Monitor engagement and repeat buying trends |
+| **Delight Segment Size** | Measure whether segment is growing or shrinking |
+| **Customer Lifetime Value (by cohort)** | Assess long-term value creation from retention strategies |
+| **Product Category Affinity** | Monitor shifting preferences and category concentration |
+| **VIP Program Engagement** | Measure adoption and participation in loyalty initiatives |
+
+---
+
+**Data Note:** This analysis is based on historical data through December 2011. All frequency metrics represent cumulative historical purchase behavior, not annualized purchase frequency.",4,5,5,3,3,20,80.0,FAIL
+16,Revenue Growth,How can we increase the average order value of Upsell customers?,"### Key Findings
+
+The Upsell segment presents a compelling opportunity for average order value (AOV) growth:
+
+| Metric | Upsell | Context |
+|--------|--------|---------|
+| **Average Order Value** | £171.08 | Lowest among all segments |
+| **Orders Per Customer** | 22.21 | Highest purchase frequency |
+| **Units Per Order** | 92.09 | Relatively low basket size |
+| **Customer Count** | 63 | Smallest segment |
+| **Revenue Per Customer** | £3,799.09 | Strong total value despite low AOV |
+
+### Business Implications
+
+The Upsell segment is characterized by **frequent, high-volume purchasers who buy in small quantities**. Despite being the smallest segment, they demonstrate exceptional loyalty with 22 orders per customer—significantly higher than any other segment (Delight averages 37.08 but across a larger customer base; Retain averages 8.75).
+
+**The critical insight**: These customers are loyal but are leaving substantial revenue on the table. Their low AOV combined with high purchase frequency indicates they are **underbuying per transaction relative to their engagement level**.
+
+### Actionable Recommendations
+
+#### 1. **Product Bundling and Multi-Pack Incentives**
+   - **Finding**: Upsell customers' top products (WHITE HANGING HEART T-LIGHT HOLDER, ASSORTED COLOUR BIRD ORNAMENT, REGENCY CAKESTAND) have high penetration (47.62%, 34.92%, 49.21%) but low revenue contribution.
+   - **Strategy**: Create themed bundles combining complementary items from their top-5 products with modest discounts (e.g., 10-15% bundling discount) to increase units per order without eroding per-unit margins.
+   - **Business Objective**: Increase units per order from 92 to 110+, lifting AOV to £190+.
+   - **Test**: A/B test bundle pricing (tiered discounts at 2-item, 3-item, and 5-item thresholds) with email promotions.
+
+#### 2. **Higher-Value Product Introduction**
+   - **Finding**: The Delight segment (highest AOV at £637.99) purchases products like REGENCY CAKESTAND 3 TIER at much higher volumes. The Pamper segment (AOV £934.20) includes premium items and storage jars.
+   - **Strategy**: Analyze why Upsell customers haven't adopted higher-value products. Create targeted product recommendations promoting premium or gift-sets that align with their historical purchase categories.
+   - **Business Objective**: Shift product mix toward higher-margin items without cannibalizing existing orders.
+   - **Test**: Email campaign with personalized product recommendations based on purchase history; measure uplift in AOV and product diversification.
+
+#### 3. **Tiered Order Value Incentives**
+   - **Finding**: With 22 orders per customer, Upsell customers are extremely price-sensitive to transaction costs. Small incremental spending may unlock better economics.
+   - **Strategy**: Implement a ""spend incentive"" (e.g., ""Spend £200, get 5% off"") designed to push AOV from £171 to £200 while maintaining frequency.
+   - **Business Objective**: Increase AOV by £30-40 per order; at 22 orders/year, this yields £660-880 incremental revenue per customer.
+   - **Test**: A/B test against control group; monitor frequency impact (risk: customers may consolidate orders to reach threshold, reducing order count).
+
+#### 4. **Free Shipping Thresholds**
+   - **Finding**: Low AOV (£171) may reflect shipping costs inhibiting larger baskets.
+   - **Strategy**: Introduce free shipping at £200-250, designed to nudge order values upward without explicit discounting.
+   - **Business Objective**: Increase AOV while improving perceived value.
+   - **Test**: Compare conversion rates, AOV, and customer acquisition cost before/after implementation.
+
+### KPIs to Monitor
+
+- **Average Order Value** (target: increase from £171 to £200+)
+- **Units Per Order** (target: increase from 92 to 110+)
+- **Orders Per Customer** (monitor for cannibalization)
+- **Revenue Per Customer** (annual or quarterly)
+- **Product Penetration** (track adoption of recommended higher-value items)
+- **Bundle Attachment Rate** (% of orders containing bundles)
+- **Margin Impact** (ensure discounting doesn't erode profitability)
+
+### Data Limitations
+
+Product data does not indicate whether customers purchase items together (basket analysis). Before investing heavily in bundling, conduct market basket analysis to validate which products are frequently co-purchased by Upsell customers specifically. This will ensure bundle recommendations are based on actual customer behavior rather than segment-wide patterns.",3,5,4,4,2,18,72.0,FAIL
+17,Customer Reactivation,How can we reactivate Re-Engage customers?,"## Key Findings
+
+The **Re-Engage segment** represents a significant reactivation opportunity:
+
+- **Customer Base**: 1,789 customers (30.6% of total customers)
+- **Revenue Contribution**: £903,410 (5.3% of total revenue)
+- **Customer Recency**: 474.6 days since last purchase (highly inactive)
+- **Purchase History**: Average 1.8 orders per customer
+- **Revenue per Customer**: £504.98 (lowest among all segments)
+- **Average Order Value**: £280.13
+
+These customers have made purchases historically but have been dormant for over 15 months on average, representing a substantial pool of previously engaged buyers who could potentially be reactivated.
+
+---
+
+## Supporting Data
+
+| Metric | Re-Engage | Active Customers | Inactive Customers |
+|--------|-----------|------------------|-------------------|
+| Count | 1,789 | 2,871 | 2,389 |
+| Avg Recency (days) | 474.6 | 32.0 | 420.6 |
+| Revenue per Customer | £504.98 | £4,798.13 | £968.48 |
+| Avg Order Value | £280.13 | £481.12* | £304.51* |
+
+**Highest-penetration products in Re-Engage segment:**
+1. WHITE HANGING HEART T-LIGHT HOLDER (18.4% penetration)
+2. REGENCY CAKESTAND 3 TIER (10.2% penetration)
+3. VINTAGE UNION JACK BUNTING (5.5% penetration)
+
+---
+
+## Business Implications
+
+Re-Engage customers present three critical business opportunities:
+
+1. **Revenue Recovery Potential**: With £504.98 historical revenue per customer, reactivating even a portion of this segment could generate meaningful revenue uplift without acquiring new customers.
+
+2. **Lower Friction Than New Acquisition**: These customers have already purchased successfully and have a known purchase history, making them potentially easier to reconnect than acquiring new customers.
+
+3. **Risk of Permanent Churn**: The 15+ month dormancy period suggests customers may be moving toward permanent churn. Delay in reactivation increases the risk of irreversible loss.
+
+---
+
+## Actionable Recommendations
+
+### 1. **Targeted Win-Back Campaign**
+   - **Strategy**: Launch a personalized email campaign offering incentives to re-engage this segment.
+   - **Approach**: 
+     - Segment Re-Engage customers by historical purchase patterns and preferences
+     - Create win-back email series with personalized product recommendations based on their past purchases
+     - Test time-limited discounts or special offers (e.g., ""10% off your next order"" or ""Free shipping on your return"")
+   - **Intended Objective**: Reactivate dormant customers and drive at least one repeat purchase
+   - **KPIs to Monitor**:
+     - Campaign open rate and click-through rate
+     - Reactivation rate (% making a purchase after campaign)
+     - Average order value of reactivated customers
+     - Revenue generated vs. campaign investment
+
+### 2. **Product-Based Reactivation Messaging**
+   - **Strategy**: Highlight products this segment has purchased before or complementary items.
+   - **Approach**:
+     - Promote the WHITE HANGING HEART T-LIGHT HOLDER (highest penetration at 18.4%)
+     - Create bundled offers combining high-penetration items
+     - Personalize recommendations based on their purchase history
+   - **Intended Objective**: Lower the barrier to repurchase by featuring familiar or related products
+   - **KPIs to Monitor**:
+     - Product-specific conversion rates
+     - Bundle attachment rate
+     - Average order value by product recommendation type
+
+### 3. **Tiered Reactivation Approach**
+   - **Strategy**: Segment Re-Engage customers by recency and revenue history to prioritize efforts.
+   - **Approach**:
+     - **Tier 1 (High Value)**: Customers with higher historical revenue per customer—offer premium incentives or exclusive access
+     - **Tier 2 (Standard)**: Mid-tier customers—use standard win-back campaigns
+     - **Tier 3 (Lower Value)**: Lower spenders—use minimal incentive or non-discounted content
+   - **Intended Objective**: Allocate reactivation budget more efficiently by prioritizing high-potential customers
+   - **KPIs to Monitor**:
+     - Reactivation rate by tier
+     - Cost per reactivation by tier
+     - Revenue generated per tier relative to incentive cost
+
+### 4. **Frequency and Recency Testing**
+   - **Strategy**: Test whether customers respond better to discount-based or value-based messaging.
+   - **Experiment Design**:
+     - **Group A**: 15% discount offer
+     - **Group B**: Free shipping on orders over £25
+     - **Group C**: ""Special welcome back"" message with no incentive
+   - **Intended Objective**: Identify which reactivation incentive generates highest ROI
+   - **KPIs to Monitor**:
+     - Reactivation rate by group
+     - Average order value by group
+     - Margin impact of incentives vs. incremental revenue
+
+### 5. **Re-engagement Cadence Testing**
+   - **Strategy**: Test optimal contact frequency and timing to avoid unsubscribes while encouraging action.
+   - **Approach**:
+     - Create a multi-touch campaign (3-4 emails over 4-6 weeks)
+     - Test different send times and days
+     - Monitor unsubscribe rates and negative responses
+   - **Intended Objective**: Find the balance between visibility and audience fatigue
+   - **KPIs to Monitor**:
+     - Unsubscribe rate
+     - Campaign-to-next-purchase time
+     - Overall reactivation rate by cadence variant
+
+---
+
+## KPIs to Monitor
+
+- **Reactivation Rate**: % of Re-Engage customers who make a purchase within 60-90 days of campaign launch
+- **Cost per Reactivation**: Total campaign investment ÷ number of reactivated customers
+- **Incremental Revenue**: Revenue from reactivated customers minus campaign costs
+- **Repeat Purchase Rate**: % of reactivated customers who make a second purchase within 180 days
+- **Churn Rate Post-Reactivation**: Track how many reactivated customers return to dormancy
+- **AOV Trend**: Average order value of reactivated customers vs. their historical AOV
+- **Engagement Metrics**: Email open rates, click-through rates, unsubscribe rates by campaign variant
+
+---
+
+## Data Limitations
+
+This analysis is based on historical transaction data through December 2011. Modern reactivation campaigns should validate messaging, channel strategy (email, SMS, paid ads), and incentive levels through controlled experiments before broad rollout.",4,5,5,4,3,21,84.0,FAIL
+18,Marketing Prioritization,"If we have a limited marketing budget, which customer segments should we prioritize and why?","### Key Findings
+
+With a limited budget, I recommend **prioritizing three tiers of investment**, each with distinct business objectives:
+
+---
+
+## **Tier 1: Defend & Grow (Delight Segment) — 40-50% of Budget**
+
+| Metric | Delight |
+|--------|---------|
+| **Customer Count** | 361 (6.17% of base) |
+| **Revenue Contribution** | £8.54M (49.87% of total) |
+| **Revenue per Customer** | £23,657 |
+| **Purchase Frequency** | 37.08 orders per customer |
+| **Recency** | 29 days (most recent) |
+
+**Why this matters:**
+- **Concentration risk**: Nearly 50% of revenue from 6% of customers means retention here is critical
+- **High lifetime value**: These customers spend 30x more per customer than the ""Nurture"" segment
+- **Engagement signal**: Most recent purchases (29 days) indicate active, engaged behavior
+- **High purchase frequency**: 37 orders per customer shows strong repeat purchase behavior
+
+---
+
+## **Tier 2: Retain & Stabilize (Retain Segment) — 30-40% of Budget**
+
+| Metric | Retain |
+|--------|--------|
+| **Customer Count** | 1,023 (17.48% of base) |
+| **Revenue Contribution** | £2.99M (17.51% of total) |
+| **Revenue per Customer** | £2,931 |
+| **Purchase Frequency** | 8.75 orders per customer |
+| **Recency** | 78 days (moderately recent) |
+
+**Why this matters:**
+- **Second-largest revenue driver**: Contributes over 17% of total revenue
+- **At-risk signal**: Recency of 78 days suggests declining engagement (not as recent as Delight)
+- **Stabilization opportunity**: Lower frequency (8.75 vs. 37 orders) indicates potential churn risk
+- **Recoverable value**: With intervention, these customers could return to Delight status
+
+---
+
+## **Tier 3: Reactivation Focus (Re-Engage + Inactive Segments) — 20-30% of Budget**
+
+| Metric | Re-Engage | Inactive |
+|--------|-----------|----------|
+| **Customer Count** | 1,789 + 2,389 = 4,178 (71% of base) |
+| **Historical Revenue Contribution** | £903K + £2.31M = £3.21M |
+| **Recency** | 475 days / 421 days (highly stale) |
+| **Revenue per Customer** | £505 / £968 |
+
+**Why this matters:**
+- **Volume opportunity**: 71% of your customer base is inactive or at-risk
+- **Lower incremental cost**: Win-back campaigns often cost less than acquisition
+- **Hidden revenue potential**: Even 10-15% reactivation of Inactive customers (2,389) could generate meaningful incremental revenue
+- **Quick wins potential**: Some customers in this segment may respond to timely, relevant messaging
+
+---
+
+### Business Implications
+
+| Budget Scenario | Allocation Strategy |
+|-----------------|-------------------|
+| **Very Limited** | 100% Delight + early-stage Retain retention programs |
+| **Moderate** | 50% Delight / 35% Retain / 15% low-cost Re-Engage experiments |
+| **Healthy** | 40% Delight / 35% Retain / 25% structured reactivation campaigns |
+
+---
+
+### Actionable Recommendations
+
+**1. Delight Segment (VIP Protection)**
+- **Strategy**: Premium engagement and exclusive benefits
+- **Rationale**: These 361 customers fund ~half your business; retention is paramount
+- **Action**: Develop a VIP loyalty program with early access to products, exclusive discounts, or personalized service
+- **Business Objective**: Prevent churn and increase share-of-wallet
+- **KPIs to Monitor**: Retention rate, repeat purchase frequency, revenue per customer, customer recency
+
+**2. Retain Segment (Engagement Recovery)**
+- **Strategy**: Re-engagement campaigns targeting declining activity
+- **Rationale**: Average recency of 78 days suggests these customers are slipping; timely intervention can prevent full churn
+- **Action**: Launch targeted email campaigns with personalized product recommendations based on their purchase history; test incentive-based promotions to restart purchase cycles
+- **Business Objective**: Move customers back toward Delight status and reduce churn rate
+- **KPIs to Monitor**: Email engagement rate, reopened purchase frequency, segment migration (Retain → Delight), time since last purchase
+
+**3. Re-Engage Segment (Low-Cost Win-Back)**
+- **Strategy**: Structured reactivation campaign for stale customers
+- **Rationale**: 1,789 customers haven't purchased in ~15 months; a small reactivation rate generates meaningful revenue at lower acquisition cost
+- **Action**: Test a ""We miss you"" campaign with a limited-time incentive (discount, free shipping, or exclusive offer); segment by previous purchase behavior to personalize messaging
+- **Business Objective**: Reactivate cost-effectively and validate demand among dormant customers
+- **KPIs to Monitor**: Campaign response rate, reactivation rate, repeat purchase rate, incremental revenue, cost per reactivated customer
+
+---
+
+### KPIs to Monitor Across All Segments
+
+- **Delight**: Retention rate, customer recency trend, revenue per customer trend, churn rate
+- **Retain**: Recency decline, frequency improvement, segment migration rate
+- **Re-Engage**: Reactivation rate, repeat purchase rate, campaign ROI
+
+---
+
+### Key Limitation
+
+This analysis is based on historical purchase behavior through December 2011. Customer value rankings should be validated against current data, as segment composition and purchase patterns may have shifted. Also note that frequency represents total historical orders, not annual purchase rate.",2,4,4,3,2,15,60.0,FAIL
+19,Marketing Experimentation,Design an A/B test to improve repeat purchases among Nurture customers.,"## A/B Test Design: Improving Repeat Purchases Among Nurture Customers
+
+### Key Findings About Nurture Customers
+
+Nurture customers represent a substantial but underdeveloped segment:
+
+| Metric | Value |
+|--------|-------|
+| **Customer Count** | 2,354 (40.2% of base) |
+| **Revenue Contribution** | £1.86M (10.9% of total) |
+| **Historical Revenue per Customer** | £791.12 |
+| **Average Order Value** | £271.16 |
+| **Orders per Customer** | 2.92 |
+| **Average Recency** | 89 days |
+
+**The Core Opportunity:** Nurture customers are recent but infrequent purchasers. With only 2.92 orders per customer historically, they represent significant untapped repeat-purchase potential. Their low recency (89 days) suggests many are still within a reactivation window.
+
+---
+
+### Why Repeat Purchase Improvement Matters
+
+- Moving Nurture customers from 2.92 to 3.5+ orders per customer would generate incremental revenue with minimal acquisition cost
+- Nurture customers have demonstrated purchase intent and familiarity with the brand
+- Low order frequency creates room for measurable improvement within typical test timeframes
+
+---
+
+## Recommended A/B Test Framework
+
+### **Test Hypothesis**
+
+**Primary:** Targeted repeat-purchase incentives combined with personalized product recommendations will increase repeat purchase rate and order frequency among Nurture customers.
+
+**Secondary:** Different incentive structures or messaging approaches will resonate differently based on recency and purchase patterns.
+
+---
+
+### **Test Design: ""Repeat Purchase Catalyst""**
+
+#### **Control Group (50% of Nurture segment)**
+- Standard email cadence (if applicable)
+- No special incentives or personalized recommendations
+- Baseline repeat purchase behavior tracking
+
+#### **Treatment Group A (25% of Nurture segment): Personalized Recommendation + Modest Incentive**
+- **Trigger:** 30 days after last purchase
+- **Mechanism:** 
+  - Personalized email featuring top products from customer's purchase history (Regency Cakestand, White Hanging Heart T-Light Holder, Assorted Colour Bird Ornament)
+  - Cross-category product recommendations based on purchase type
+  - Modest incentive: **£10-15 discount on next order over £75** (or equivalent discount structure to protect margin)
+  - Clear call-to-action with product links
+- **Cadence:** One email at 30 days; optional follow-up at 45 days if no purchase
+
+#### **Treatment Group B (25% of Nurture segment): Loyalty Point Accumulation + Reward Messaging**
+- **Trigger:** 30 days after last purchase
+- **Mechanism:**
+  - Email highlighting earned points from previous purchases (""You've earned 50 points—redeem for £15 off"")
+  - Personalized recommendations tied to earned rewards
+  - Messaging emphasizing progression (""3 more purchases to unlock VIP status"" or tiered benefits)
+  - No direct discount; instead, points-based redemption
+- **Cadence:** One email at 30 days; optional follow-up at 45 days
+
+---
+
+### **Test Variables & Rationale**
+
+| Variable | Control | Treatment A | Treatment B | Why It Matters |
+|----------|---------|-------------|-------------|-----------------|
+| **Incentive Type** | None | Direct Discount | Points/Loyalty | Tests whether immediate discount or accumulated value drives repeat purchases |
+| **Messaging Focus** | N/A | Urgency + Personalization | Progress + Status | Distinguishes price motivation from loyalty motivation |
+| **Product Personalization** | No | Yes (high-penetration products) | Yes | Validates whether top products (18% penetration) resonate as recommendations |
+| **Timing** | Existing cadence | Day 30 post-purchase | Day 30 post-purchase | Targets optimal reactivation window for 89-day average recency |
+
+---
+
+### **Test Duration & Sample Size**
+
+- **Duration:** 60 days (allows 30-day initial trigger + 30-day response window)
+- **Sample Size:** Minimum 2,000 customers total (667 per group) to achieve statistical significance for order-level metrics
+- **Minimum Population:** Nurture segment has 2,354 customers—sufficient for robust testing
+
+---
+
+### **Key Performance Indicators (KPIs)**
+
+| KPI | Measurement | Target Success Criteria |
+|-----|-------------|------------------------|
+| **Repeat Purchase Rate** | % of customers making 2nd purchase within 60 days | Treatment groups >15% higher than control |
+| **Order Frequency** | Average orders per customer during test period | Treatment groups average 1.3+ orders vs. control ~0.8 |
+| **Average Order Value** | Revenue per order across all purchases | Maintain or exceed £271.16 (control should match historical) |
+| **Revenue per Customer** | Total test period revenue ÷ customer count | Treatment groups >£50-75 above control |
+| **Email Engagement** | Open rate, click-through rate | Treatment A & B: >25% open rate, >8% CTR |
+| **Incremental Revenue** | Treatment revenue minus control × full-year projection | Calculate ROI against campaign costs |
+
+---
+
+### **Secondary Metrics to Monitor**
+
+- **Product-Level Performance:** Which top products (Regency Cakestand, White Hanging Heart T-Light) drive conversions
+- **Segment Migration Risk:** Track if any customers move out of Nurture segment (indicates success)
+- **Cart Abandonment:** Monitor whether incentives reduce or increase abandonment
+- **Margin Impact:** Actual discount redemption vs. budget; average order value net of incentive
+
+---
+
+### **Statistical Rigor**
+
+- **Power Analysis:** Minimum power of 80% to detect a 15% improvement in repeat purchase rate
+- **Significance Level:** p < 0.05
+- **Confidence Intervals:** Report 95% CI for primary KPIs
+- **Interim Analysis:** Optional check at 30 days to identify early performance signals; adjust messaging (not incentive levels) if needed
+
+---
+
+### **Implementation Considerations**
+
+1. **Eligibility Criteria:**
+   - Nurture segment customers only (last purchase 60–120 days ago, 1–4 historical purchases)
+   - Exclude very recent purchasers (last 7 days) to avoid message fatigue
+   - Exclude customers who recently received competing campaigns
+
+2. **Incentive Validation:**
+   - Test A discount (£10–15) should represent <5% margin erosion on typical orders
+   - Test B points structure should feel equivalent in perceived value but protect margin better
+   - Recommend pre-testing messaging clarity with small sample
+
+3. **Product Selection Rationale:**
+   - Top 3 Nurture products show 18.1%, 15.1%, 12.7% penetration respectively
+   - Regency Cakestand appears in top 5 for every segment (highest cross-segment relevance)
+   - White Hanging Heart T-Light has strong penetration across Nurture and Re-Engage segments
+
+4. **Data Infrastructure:**
+   - Track unique customer IDs to link multiple purchases within test period
+   - Capture email send timestamp and delivery confirmation
+   - Log incentive redemption (discount code or points allocation) to calculate true ROI
+
+---
+
+### **Validation & Next Steps**
+
+**If Treatment A outperforms Control:**
+- Hypothesis: Direct incentives drive Nurture customers to repeat purchase
+- Recommended Action: Scale to remaining Nurture segment; consider time-limited offers as ongoing tactic
+- Next Test: Optimize discount level (£8 vs. £12 vs. £15) or threshold (£50 vs. £75)
+
+**If Treatment B outperforms Control:**
+- Hypothesis: Loyalty framing and progress messaging resonate with Nurture segment
+- Recommended Action: Develop formal loyalty program for Nurture → Retain pipeline
+- Next Test: Validate tiered benefits structure and threshold to unlock rewards
+
+**If Control outperforms Treatments:**
+- Hypothesis: Nurture customers may respond better to different messaging (e.g., product education, scarcity, seasonal themes)
+- Recommended Action: Test alternative messaging approaches (not incentive-dependent)
+- Learning: Consider whether email channel or timing is suboptimal for this segment
+
+---
+
+### **Business Impact Projection (If Successful)**
+
+Assuming Test A achieves 15% higher repeat purchase rate:
+
+- **Additional Orders:** 2,354 customers × 15% × estimated 0.5 incremental orders = ~177 orders
+- **Incremental Revenue (60-day test):** 177 orders × £271.16 AOV = **~£48,000**
+- **Annualized Opportunity:** Scaling successful treatment to full Nurture segment could generate **£192,000–240,000 incremental revenue**
+- **Campaign Cost (email + incentive discount):** Estimate £5,000–8,000 (email platform + discount budget)
+- **Preliminary ROI:** 6–10x return if successful
+
+This test validates whether Nurture customers respond to repeat-purchase mechanisms before investing in broader retention programs.",4,5,4,3,2,18,72.0,FAIL

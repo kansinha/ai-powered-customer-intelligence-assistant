@@ -1,0 +1,6 @@
+criterion,V1,V2,V3,V1_to_V3_improvement
+data_grounding,3.4,3.6,4.2,0.8
+business_relevance,4.8,4.8,5.0,0.2
+actionability,4.4,4.4,4.8,0.4
+measurement,3.4,3.4,3.6,0.2
+analytical_accuracy,2.4,3.0,2.8,0.4

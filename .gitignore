@@ -1,0 +1,46 @@
+
+# API credentials and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Large datasets
+Data/Raw/
+Data/Processed/cleaned_transactions.csv
+
+# Backup files
+Notebooks/*_backup.ipynb
+ai_assistant_v1.py
+ai_assistant_v2.py
+
+# Duplicate evaluation output
+marketing_evaluation_results.csv
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Incomplete analysis - reserved for future development
+Notebooks/02_customer_ret_cohort.ipynb
+
+# Earlier evaluation comparison reports
+/evaluation_criteria_comparison.csv
+/evaluation_summary_comparison.csv
+/evaluation_test_comparison.csv
