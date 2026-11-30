@@ -327,14 +327,14 @@ These classifications are rule-based indicators of historical customer activity 
 The assistant retrieves historical business metrics
 and presents them in an accessible format.
 
-![AI Customer Insights](Dashboard/screenshots/screenshots/05_ai_customer_insights.png)
+![AI Customer Insights](Dashboard/screenshots/05_ai_customer_insights.png)
 
 #### AI-Assisted Marketing Strategy
 
 The assistant generates proposed marketing strategies
 based on customer purchasing behavior.
 
-![AI Marketing Strategy](Dashboard/screenshots/screenshots/06_ai_marketing_strategy.png)
+![AI Marketing Strategy](Dashboard/screenshots/06_ai_marketing_strategy.png)
 
 #### Statistical Experiment Planning
 
